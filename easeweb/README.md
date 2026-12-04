@@ -21,9 +21,16 @@ agy plugin install https://github.com/svyatoslavoh/easeweb-plugin
 ### Local Validation & Testing
 
 ```bash
-agy plugin validate --strict ./plugins/easeweb
-agy plugin install ./plugins/easeweb
+agy plugin validate --strict ./easeweb
+agy plugin install ./easeweb
 ```
+
+### Manual Installation
+
+Copy the `easeweb/` directory into your Antigravity plugins folder:
+
+- **macOS / Linux:** `~/.gemini/config/plugins/easeweb/`
+- **Windows:** `%USERPROFILE%\.gemini\config\plugins\easeweb\`
 
 ## Authentication
 
