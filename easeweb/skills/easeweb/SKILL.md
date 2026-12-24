@@ -32,22 +32,26 @@ platform connected via the `easeweb` MCP server (`https://easeweb.host/mcp/`).
 ## Building High-Quality Decks
 
 1. **Build the full deck in one call when possible**:
-   - Use `create_presentation` with all slides and objects defined cleanly on
-     the `1280x720` canvas.
+   - Use `create_html_deck` (for custom HTML/CSS visual decks) or `create_presentation` (for block-based decks).
+   - Default canvas is `1280x720` (`16:9`). For **mobile vertical decks** (Telegram, Reels, Shorts, phone viewing), use `format: "9:16"` (`720x1280`, or `w: 1080, h: 1920`) or call `set_presentation_size` — stack content vertically top-to-bottom, use large typography (`44-56px` headings, `22-28px` body at `720x1280`), and leave ~14% bottom breathing room for synchronized word-highlighted subtitles (`set_slide_subtitles`).
    - Pick a cohesive theme (`light`, `dark`, `paper`, `midnight`, `forest`,
-     `sunset`) so defaults match automatically.
+     `sunset`, `stone`, `swiss`, `sage`, `slate`, `plum`, `obsidian`) so defaults match automatically.
    - Use `table` blocks for structured comparisons, `code` blocks with
      `runnable: true` for interactive SQL / Python / Bash / MongoDB / Redis /
      ClickHouse examples, and `button` blocks with `link: {"kind": "slide", "slide_number": N}`
      for interactive agendas and branching flows.
 
-2. **Keep layout clean and legible**:
-   - Leave generous margins (`x >= 60`, `y >= 48`, width `<= 1160`) and avoid
-     overlapping text blocks.
-   - Keep each slide focused on one clear idea; put detailed talking points in
-     speaker `notes`.
+2. **Keep layout clean, animated, and legible**:
+   - Leave generous margins (`x >= 60`, `y >= 48`, width `<= 1160` on `1280x720`; or `>= 36px` horizontal padding and ~14% bottom space for subtitles on `720x1280` vertical slides) and avoid overlapping text blocks.
+   - Use `list_html_templates` for designer HTML/CSS layouts and add motion/accents with `data-anim` (`fade-up`, `spotlight`, `pop`, `paper-drop`, `toss-in`, `unfold`, `stamp`) and `data-accent` (`highlight`, `brush`, `circle`, `underline`, `wavy`, `box`, `cross`) with `data-delay` up to `60000` ms to sync with voiceover.
+   - Keep each slide focused on one clear idea; put spoken scripts (Markdown supported) in speaker `notes` (`set_speaker_notes`).
 
-3. **Include translations when appropriate**:
+3. **Narration, synchronized subtitles, and export**:
+   - Synthesize speech with `generate_voiceover` (default neural voices `ru-RU-SvetlanaNeural` / `en-US-AriaNeural`, or the user's TTS API / voice clone) or attach external base64 audio directly via `upload_voiceover`.
+   - Tune synchronized word-highlighted subtitles (position `x`/`y`, width `w`, `size`, `align`, `offset_ms`, `enabled`) with `set_slide_subtitles` (supports `apply_all: true`).
+   - Export `.pptx`, `.zip`, or `.pdf` with `export_presentation`; animated video export (MP4 16:9, Mobile 9:16, WebM with voiceover & burned-in subtitles) is available in the web Export menu.
+
+4. **Include translations when appropriate**:
    - Set `lang` (`"ru"` or `"en"`) to match the primary text language.
    - Populate `title_tr`, `name_tr`, and block `props.tr` for the other site
      language whenever the user wants a bilingual presentation; check
@@ -60,8 +64,7 @@ platform connected via the `easeweb` MCP server (`https://easeweb.host/mcp/`).
      scripts, call `check_code` to verify that every runnable block executes
      cleanly and matches its expected output.
 2. **Visual inspection**:
-   - Call `preview_slides` on newly created or heavily edited slides to inspect
-     the rendered output and fix any text overflow, overlap, or contrast issues.
+   - Call `preview_contact_sheet` to inspect up to 12 slides stitched into a single labelled PNG grid in one turn, or `preview_slides` on newly created or heavily edited slides to fix any text overflow, overlap, or contrast issues.
 3. **Share the result**:
    - Always return the clickable presentation URL (`https://easeweb.host/movie/<slug>/`)
      and summarize what was created or changed.
