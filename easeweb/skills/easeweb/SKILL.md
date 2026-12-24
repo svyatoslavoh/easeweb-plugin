@@ -43,7 +43,7 @@ platform connected via the `easeweb` MCP server (`https://easeweb.host/mcp/`).
 
 2. **Keep layout clean, animated, and legible**:
    - Leave generous margins (`x >= 60`, `y >= 48`, width `<= 1160` on `1280x720`; or `>= 36px` horizontal padding and ~14% bottom space for subtitles on `720x1280` vertical slides) and avoid overlapping text blocks.
-   - Use `list_html_templates` for designer HTML/CSS layouts and add motion/accents with `data-anim` (`fade-up`, `spotlight`, `pop`, `paper-drop`, `toss-in`, `unfold`, `stamp`) and `data-accent` (`highlight`, `brush`, `circle`, `underline`, `wavy`, `box`, `cross`) with `data-delay` up to `60000` ms to sync with voiceover.
+   - Use `list_html_templates` for designer HTML/CSS layouts (including `isometric-flow` 3D architecture diagram with camera zoom-out & flowing packets) and add zero-JS motion/camera/accents with `data-anim` (`fade-up`, `spotlight`, `spring-pop`, `spot-in`, `metric-flash`, `draw-path`, `pop`, `paper-drop`, `toss-in`, `unfold`, `stamp`), `data-cam` (`focus-to-wide`, `wide-to-focus`, `pan-left`, `pan-right`, `zoom-in`, `zoom-out`), `data-ambient` (`float`, `pulse`, `wiggle`, `flow-dash`, `ring-pulse`), and `data-accent` (`highlight`, `brush`, `circle`, `underline`, `wavy`, `box`, `cross`) with `data-delay` up to `60000` ms to sync with voiceover.
    - Keep each slide focused on one clear idea; put spoken scripts (Markdown supported) in speaker `notes` (`set_speaker_notes`).
 
 3. **Narration, synchronized subtitles, and export**:
