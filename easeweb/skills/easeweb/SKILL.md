@@ -33,7 +33,7 @@ platform connected via the `easeweb` MCP server (`https://easeweb.host/mcp/`).
 
 1. **Build the full deck in one call when possible**:
    - Use `create_html_deck` (for custom HTML/CSS visual decks) or `create_presentation` (for block-based decks).
-   - Default canvas is `1280x720` (`16:9`). For **mobile vertical decks** (Telegram, Reels, Shorts, phone viewing), use `format: "9:16"` (`720x1280`, or `w: 1080, h: 1920`) or call `set_presentation_size` — stack content vertically top-to-bottom, use large typography (`44-56px` headings, `22-28px` body at `720x1280`), and leave ~14% bottom breathing room for synchronized word-highlighted subtitles (`set_slide_subtitles`).
+   - Default canvas is `1280x720` (`16:9`). For **mobile vertical decks** (Telegram, Reels, TikTok, Shorts), use `format: "9:16"` (`720x1280`, or `w: 1080, h: 1920`) or call `set_presentation_size` — stack content vertically top-to-bottom, use large typography (`44-56px` headings, `22-28px` body at `720x1280`), and keep key visuals & synchronized subtitles inside the social safe zone (`x: 32..590, y: 173..973` on `720x1280`; subtitles around `x: 44, y: 69, w: 74` via `set_slide_subtitles`).
    - Pick a cohesive theme (`light`, `dark`, `paper`, `midnight`, `forest`,
      `sunset`, `stone`, `swiss`, `sage`, `slate`, `plum`, `obsidian`) so defaults match automatically.
    - Use `table` blocks for structured comparisons, `code` blocks with
@@ -65,6 +65,7 @@ platform connected via the `easeweb` MCP server (`https://easeweb.host/mcp/`).
      cleanly and matches its expected output.
 2. **Visual inspection**:
    - Call `preview_contact_sheet` to inspect up to 12 slides stitched into a single labelled PNG grid in one turn, or `preview_slides` on newly created or heavily edited slides to fix any text overflow, overlap, or contrast issues.
+   - For `9:16` mobile decks (Instagram Reels, TikTok, YouTube Shorts), call `preview_safe_zones` (`preset: "all" | "reels" | "tiktok" | "shorts"`) to visually see the semi-transparent platform UI overlay (top tabs, right like/comment/share rail, bottom author/caption bar) and resolve any reported `safe_zone_warnings`.
 3. **Share the result**:
    - Always return the clickable presentation URL (`https://easeweb.host/movie/<slug>/`)
      and summarize what was created or changed.
