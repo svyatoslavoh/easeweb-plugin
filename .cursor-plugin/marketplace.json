@@ -1,0 +1,17 @@
+{
+  "name": "easeweb-plugin",
+  "owner": {
+    "name": "EaseWeb",
+    "url": "https://easeweb.host"
+  },
+  "metadata": {
+    "description": "Official EaseWeb plugin marketplace for Cursor: interactive web presentations, 9:16 Reels/TikTok/Shorts videos, custom HTML/CSS + SVG motion design, voiceover & karaoke subtitles, and runnable-code courses."
+  },
+  "plugins": [
+    {
+      "name": "easeweb",
+      "source": "./easeweb",
+      "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, custom HTML/CSS + SVG motion decks, and runnable-code courses on EaseWeb (easeweb.host)."
+    }
+  ]
+}
