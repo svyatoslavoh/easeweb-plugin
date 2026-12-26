@@ -1,0 +1,25 @@
+{
+  "name": "easeweb",
+  "displayName": "EaseWeb",
+  "version": "1.2.0",
+  "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, custom HTML/CSS + SVG motion decks, and runnable-code courses on EaseWeb (easeweb.host).",
+  "author": {
+    "name": "EaseWeb",
+    "url": "https://easeweb.host"
+  },
+  "homepage": "https://easeweb.host/docs/mcp/",
+  "repository": "https://github.com/svyatoslavoh/easeweb-plugin",
+  "icon": "assets/logo.png",
+  "keywords": [
+    "easeweb",
+    "presentations",
+    "slides",
+    "reels",
+    "shorts",
+    "video",
+    "motion-design",
+    "subtitles",
+    "voiceover",
+    "mcp"
+  ]
+}

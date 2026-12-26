@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "easeweb": {
+      "type": "http",
+      "url": "https://easeweb.host/mcp/"
+    }
+  }
+}

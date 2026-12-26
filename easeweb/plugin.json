@@ -1,7 +1,7 @@
 {
   "name": "easeweb",
   "displayName": "EaseWeb",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, custom HTML/CSS + SVG motion decks, and runnable-code courses on EaseWeb (easeweb.host). Includes specialized skills for video direction, motion design, voiceover & karaoke subtitles, and interactive SQL/Python/Bash/DB labs.",
   "logo": "assets/logo.png",
   "author": {
@@ -13,7 +13,6 @@
   "suggestedPrompts": [
     "Direct a 9:16 Reels video on EaseWeb explaining how MCP servers work — original dark UI style, Tech Pill subtitles, cursor-click demo, voiceover, and safe-zone check",
     "Create a bespoke 16:9 HTML/CSS architecture deck with animated SVG diagrams, live count-up metrics, and a contact-sheet visual review",
-    "Create an interactive EaseWeb course of 6 slides about PostgreSQL indexes with a runnable SQL lab verified via check_code",
-    "Review my EaseWeb presentation, inspect safe zones or layout, and resolve open review notes"
+    "Create an interactive EaseWeb course of 6 slides about PostgreSQL indexes with a runnable SQL lab verified via check_code"
   ]
 }

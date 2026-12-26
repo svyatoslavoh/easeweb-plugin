@@ -1,0 +1,36 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "easeweb-plugin",
+  "description": "Official EaseWeb plugin marketplace for Claude Code: interactive web presentations, 9:16 Reels/TikTok/Shorts videos, custom HTML/CSS + SVG motion design, voiceover & karaoke subtitles, and runnable-code courses.",
+  "owner": {
+    "name": "EaseWeb",
+    "url": "https://easeweb.host"
+  },
+  "plugins": [
+    {
+      "name": "easeweb",
+      "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, custom HTML/CSS + SVG motion decks, and runnable-code courses on EaseWeb (easeweb.host).",
+      "version": "1.2.0",
+      "author": {
+        "name": "EaseWeb",
+        "url": "https://easeweb.host"
+      },
+      "homepage": "https://easeweb.host/docs/mcp/",
+      "repository": "https://github.com/svyatoslavoh/easeweb-plugin",
+      "category": "productivity",
+      "keywords": [
+        "presentations",
+        "slides",
+        "reels",
+        "shorts",
+        "video",
+        "motion-design",
+        "voiceover",
+        "subtitles",
+        "courses",
+        "mcp"
+      ],
+      "source": "./easeweb"
+    }
+  ]
+}
