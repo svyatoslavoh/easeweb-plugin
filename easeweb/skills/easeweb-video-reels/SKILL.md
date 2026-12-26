@@ -72,15 +72,15 @@ blindly (`set_slide_subtitles`, `apply_all=true`):
 
 ## 5. Motion, Transitions & Live Data
 
-- **Slide transitions (`transition`, `transition_duration`)**: choose from 12
-  seamless & movie transitions — `morph` (Magic Move: tag matching elements across
-  adjacent slides with `data-morph="key"` so they fly & resize smoothly between
-  slides), `push-left`, `push-up` (Reels vertical swipe), `blur-dissolve`,
-  `zoom-through` (camera fly-through), `iris` (circular cinema reveal),
-  `wipe-left`, `flip-3d`, plus classic `fade`, `slide-left`, `slide-right`,
-  `zoom` (350–650ms). All render smoothly in both the 2-layer browser viewer and
-  `ffmpeg xfade` + `acrossfade` MP4/WebM export. Vary transitions purposefully to
-  match scene beats instead of repeating one cut everywhere.
+- **Slide transitions (`transition`, `transition_duration`)**: choose from 16
+  seamless, block-choreography & movie transitions — per-block exits/entries
+  `cascade` (block wave), `scatter` (scatter & assemble from center), `wash`
+  (diagonal flow wash), `swap-depth` (foreground/background parallax), plus
+  `morph` (Magic Move: tag matching elements with `data-morph="key"`),
+  `push-left`, `push-up` (Reels vertical swipe), `blur-dissolve`,
+  `zoom-through`, `iris`, `wipe-left`, `flip-3d`, and classic `fade`,
+  `slide-left`, `slide-right`, `zoom` (350–700ms). All render smoothly in both
+  the 2-layer browser viewer and `ffmpeg xfade` + `acrossfade` MP4/WebM export.
 - **Cursor + Click**: put `data-anim="cursor-click"` on a pointer SVG/element
   positioned over a button (`data-delay`, `data-dur`) to animate arrival, press,
   and automatic click ripple.
