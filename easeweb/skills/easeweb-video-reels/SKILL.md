@@ -72,10 +72,15 @@ blindly (`set_slide_subtitles`, `apply_all=true`):
 
 ## 5. Motion, Transitions & Live Data
 
-- **Slide transitions (`transition`, `transition_duration`)**: set `fade`,
-  `slide-left`, `slide-right`, or `zoom` (300–500ms) on incoming slides so
-  exported MP4/WebM renders smooth `ffmpeg xfade` + `acrossfade` transitions
-  instead of hard cuts. Use one consistent transition family per video.
+- **Slide transitions (`transition`, `transition_duration`)**: choose from 12
+  seamless & movie transitions — `morph` (Magic Move: tag matching elements across
+  adjacent slides with `data-morph="key"` so they fly & resize smoothly between
+  slides), `push-left`, `push-up` (Reels vertical swipe), `blur-dissolve`,
+  `zoom-through` (camera fly-through), `iris` (circular cinema reveal),
+  `wipe-left`, `flip-3d`, plus classic `fade`, `slide-left`, `slide-right`,
+  `zoom` (350–650ms). All render smoothly in both the 2-layer browser viewer and
+  `ffmpeg xfade` + `acrossfade` MP4/WebM export. Vary transitions purposefully to
+  match scene beats instead of repeating one cut everywhere.
 - **Cursor + Click**: put `data-anim="cursor-click"` on a pointer SVG/element
   positioned over a button (`data-delay`, `data-dur`) to animate arrival, press,
   and automatic click ripple.
