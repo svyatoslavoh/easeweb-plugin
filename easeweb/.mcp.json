@@ -2,7 +2,7 @@
   "mcpServers": {
     "easeweb": {
       "type": "http",
-      "url": "https://easeweb.host/mcp/"
+      "url": "https://easeweb.host/mcp/code/"
     }
   }
 }

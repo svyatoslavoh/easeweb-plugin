@@ -42,7 +42,7 @@ claude plugin marketplace add svyatoslavoh/easeweb-plugin
 claude plugin install easeweb@easeweb-plugin
 ```
 
-Skills become available automatically (and as `/easeweb:easeweb`, `/easeweb:easeweb-video-reels`, `/easeweb:easeweb-motion-design`, etc.) alongside the bundled `https://easeweb.host/mcp/` MCP server.
+Skills become available automatically (and as `/easeweb:easeweb`, `/easeweb:easeweb-video-reels`, `/easeweb:easeweb-motion-design`, etc.) alongside the bundled `https://easeweb.host/mcp/code/` Code Mode MCP server (4 compact tools: `skills`, `search`, `execute`, `preview_visual`).
 
 ### Cursor
 
@@ -55,12 +55,13 @@ Clone this repository and copy `easeweb/` into Cursor's local plugins directory,
 
 No local plugin install is needed — connect the remote MCP server URL:
 
-- **MCP URL:** `https://easeweb.host/mcp/` (OAuth 2.1 sign-in or `Authorization: Bearer <key>` from https://easeweb.host/agents/)
-- All 5 craft playbooks are served live as MCP resources (`easeweb://skills/video-reels`, `easeweb://skills/motion-design`, `easeweb://skills/voice-subtitles`, `easeweb://skills/interactive-courses`), the `viral-reels-video` MCP prompt, and downloadable Markdown files at https://easeweb.host/skills/.
+- **Code Mode MCP URL (recommended, 4 compact tools — ~1.8k tokens):** `https://easeweb.host/mcp/code/` (OAuth 2.1 sign-in or `Authorization: Bearer <key>` from https://easeweb.host/agents/)
+- **Classic MCP URL (compatibility, 66 direct tools):** `https://easeweb.host/mcp/`
+- All craft playbooks are served live via the `skills` tool (`action="recommend"` / `"read"`), MCP resources (`easeweb://skills/*`), and downloadable Markdown files at https://easeweb.host/skills/.
 
 ## Authentication
 
-On first tool call, your client authenticates to `https://easeweb.host/mcp/` via **OAuth 2.1** (PKCE + Dynamic Client Registration / Client ID Metadata Document). Sign in with Google, Apple, or Yandex and choose **Read only** or **Read and write** access. Revoke any time at https://easeweb.host/agents/.
+On first tool call, your client authenticates to `https://easeweb.host/mcp/code/` via **OAuth 2.1** (PKCE + Dynamic Client Registration / Client ID Metadata Document). Sign in with Google, Apple, or Yandex and choose **Read only** or **Read and write** access. Revoke any time at https://easeweb.host/agents/.
 
 ## Links
 
