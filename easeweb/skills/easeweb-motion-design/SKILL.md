@@ -60,14 +60,38 @@ and 60fps headless video export:
     `data-count-suffix`, `data-count-decimals`, `data-delay`, `data-dur`).
   - Circular progress: SVG `<circle pathLength="100" data-ring-to="78" data-delay="300" data-dur="1200" />`.
 
-## 3. Inline SVG & Diagram Craft
+## 3. Interaction & Motion Choreography (Anchor → Transition → Settle)
+
+Great UI motion feels intentional because the eye always knows what stayed still
+and what responded — never scatter simultaneous `fade-up`s across every box:
+
+- **Persistent Anchor**: keep 1–2 structural anchors fixed across consecutive
+  slides (eyebrow/brand badge locked via `sync_element_layout`, shared axis
+  line, or a matching `data-morph="key"` card) so transitions feel spatial
+  rather than flashing a blank reset.
+- **One Focal Motion Per Beat**: lead each beat with a single focal change
+  (a hero card, SVG path draw, active segmented pill, or `cursor-click` +
+  ripple) while supporting chrome stays calm.
+- **Physics Match Meaning**:
+  - Crisp spring settle (`spring-pop`, 320–480ms) for UI controls, pills,
+    badges, and bottom-sheet cards.
+  - Measured progression (`draw-path`, `data-ring-to`, `data-count-to`,
+    800–1400ms) for diagrams, timelines, and progress meters.
+  - Gentle ambient motion (`float`, `flow-dash`) strictly on decorative graphics
+    — never on readable body text.
+- **Static & Reduced-Motion Legibility**: every slide must preserve its full
+  visual hierarchy as a static frame (thumbnails, PDF export,
+  `prefers-reduced-motion`). Never leave critical labels hidden behind
+  mid-animation opacity or overlapping paths.
+
+## 4. Inline SVG & Diagram Craft
 
 - Always specify explicit `viewBox` and crisp stroke weights (`1.5–2.5px`).
 - Animate network hops, pipelines, or architecture arrows with `draw-path` and
   `flow-dash` instead of static grey boxes.
 - Keep labels short (2–4 words per node) and ensure >= 4.5:1 text contrast.
 
-## 4. Deck-Wide Consistency & Visual QA
+## 5. Deck-Wide Consistency & Visual QA
 
 - **Sync recurring chrome**: after placing a brand pill, logo, progress bar, or
   watermark on Slide 1, use `sync_element_layout` (`kind="html"` + CSS selector

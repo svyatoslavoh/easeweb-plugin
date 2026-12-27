@@ -35,11 +35,23 @@ Before creating slides, decide 4 concrete visual variables tailored to the topic
   an overview, a deep-dive lesson, and a hands-on lab must be visually distinct
   at a glance (different focal illustration, silhouette, and accent palette).
 
-## 3. Vary Layout Rhythm Across Slides
+## 3. Vary Layout Rhythm & Keep Persistent Anchors
 
-Never repeat the same 3-column card row three slides in a row. Alternate:
+Never repeat the same 3-column card row three slides in a row. Keep recurring
+chrome (brand mark, step badge, or footer) locked in place across slides with
+`sync_element_layout`, while alternating the focal stage:
 1. Full-bleed focal diagram / SVG hero
 2. Split 45/55 (narrative left, interactive artifact right)
 3. Bold KPI / comparison bar chart on a shared axis
 4. Annotated code / terminal lab with live `Run` button
 5. Branching choice hub (`advance_mode="choice"`) or clear single-action CTA.
+
+## 4. Real-Product UI Mockup Fidelity
+
+When depicting app interfaces, modals, pickers, or dashboards on a slide:
+- Use authentic elevation steps instead of flat grey boxes (e.g. `#0D1012`
+  ground → `#171719` sheet → `#28282B` elevated pill on dark; `#F8F6F0` →
+  `#FFFFFF` with hairline borders on light) and verify >= 4.5:1 text contrast.
+- Prefer real interactive patterns — segmented selection pills, bottom sheets
+  with grab handles, progress rings/strokes around preview cards, status badges
+  — over generic wireframe rectangles.
