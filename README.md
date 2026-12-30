@@ -59,7 +59,7 @@ Clone this repository directly into Cursor's local plugins directory, then run *
 No local plugin install is needed — connect the remote MCP server URL:
 
 - **Code Mode MCP URL (recommended, 4 compact tools — ~1.8k tokens):** `https://easeweb.host/mcp/code/` (OAuth 2.1 sign-in or `Authorization: Bearer <key>` from https://easeweb.host/agents/)
-- **Classic MCP URL (compatibility, 67 direct tools):** `https://easeweb.host/mcp/`
+- **Classic MCP URL (compatibility, 68 direct tools):** `https://easeweb.host/mcp/`
 - All craft playbooks are served live via the `skills` tool (`action="recommend"` / `"read"`), MCP resources (`easeweb://skills/*`), and downloadable Markdown files at https://easeweb.host/skills/.
 
 ## Authentication

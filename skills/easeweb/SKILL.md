@@ -12,7 +12,7 @@ description: >-
 EaseWeb (`https://easeweb.host`) is a web presentation, motion-video, and
 interactive course platform connected via the `easeweb` Code Mode MCP server
 (`https://easeweb.host/mcp/code/`, 4 tools: `skills`, `search`, `execute`,
-`preview_visual`; classic 67-tool MCP remains at `https://easeweb.host/mcp/`).
+`preview_visual`; classic 68-tool MCP remains at `https://easeweb.host/mcp/`).
 
 ## Choose the Right Specialized Skill First
 

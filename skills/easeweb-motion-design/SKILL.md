@@ -21,6 +21,11 @@ Give the cart parts the same group and anim.keyframes [{"ms":28200},{"ms":31800,
 A separate strike can use {"accent":"strike","delay":34100}. The first and last poses persist.
 Set from_ms and until_ms for temporary inserts. Add fade_in_ms / fade_out_ms and optional exit
 (fade, fade-up, fade-down, fade-left, fade-right, zoom-out) instead of 4-frame opacity keyframes.
+Use slide-level group_anims (e.g. {"cart": {"from_ms":1000,"until_ms":9000,"keyframes":[...],"pivot":"group"}})
+to animate all blocks in a group around one shared center without duplicating keyframes.
+Set poster_ms on animated slides so catalog covers, PDF and static contact sheets render a clean peak frame.
+Use native type="svg" blocks for crisp inline vector diagrams (sanitized, 0 extra image uploads) and
+line style="spring" | "wave" (with amp, cycles) alongside bind_start/bind_end for physics springs and waves.
 Slide bg and block fill accept safe CSS gradients (linear-gradient / radial-gradient / conic-gradient),
 and blocks accept blend (e.g. screen, lighten, multiply) for glowing sprites on dark backgrounds.
 For narration, add sync to anim or an individual

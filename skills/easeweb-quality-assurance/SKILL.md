@@ -30,8 +30,9 @@ Run `check_layout` across the deck and inspect every warning:
 
 - Call `preview_timeline` on key animated/narrated slides (e.g.
   `timestamps_ms=[0, 500, 1500, 3000, 6000, 10000, 13000]`, `subtitles=true`)
-  to verify early frames aren't empty and karaoke subtitles never cover vital
-  diagrams or buttons.
+  or `preview_timelines` (`mode="timelines"` in Code Mode) to inspect up to 6
+  slides in one combined PNG contact sheet and catch empty early frames or
+  subtitle collisions over time.
 - Call `preview_transition` on consecutive slides to verify visual continuity,
   incoming readability at `0.0s–0.6s`, and clean subtitle handoff.
 
