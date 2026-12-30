@@ -19,7 +19,11 @@ When the author wants to drag individual objects, prefer native blocks. Estimate
 and repeated assets before writing. Prototype one group and inspect a short interval first.
 Give the cart parts the same group and anim.keyframes [{"ms":28200},{"ms":31800,"dx":480}].
 A separate strike can use {"accent":"strike","delay":34100}. The first and last poses persist.
-Set from_ms and until_ms for temporary inserts. For narration, add sync to anim or an individual
+Set from_ms and until_ms for temporary inserts. Add fade_in_ms / fade_out_ms and optional exit
+(fade, fade-up, fade-down, fade-left, fade-right, zoom-out) instead of 4-frame opacity keyframes.
+Slide bg and block fill accept safe CSS gradients (linear-gradient / radial-gradient / conic-gradient),
+and blocks accept blend (e.g. screen, lighten, multiply) for glowing sprites on dark backgrounds.
+For narration, add sync to anim or an individual
 frame, for example {"word":"mass","occurrence":2,"offset":-100}. Check exact and stale separately.
 Keep fallback times ordered and resolve missing words before publishing. Report estimated timing as such.
 Set the same anim.stagger_ms on group members for a cascade in layer order. For a moving connector,
