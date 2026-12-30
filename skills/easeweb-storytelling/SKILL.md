@@ -30,8 +30,12 @@ The #1 pacing bug in narrated slides is hiding half the slide with long
   ```html
   <div data-accent="highlight" data-sync-word="видео" data-sync-offset="-150">Видео</div>
   ```
-  When voiceover is regenerated with another voice or speed, EaseWeb
-  automatically recalculates the exact millisecond from `SlideAudio.timings`.
+  EaseWeb recalculates anchors from the active narration when the slide loads.
+  For regular blocks, set `anim.sync` to `{"word":"видео","occurrence":1}`.
+  For a motion keyframe, use `{"ms":500,"sync":{"word":"видео","offset":100}}`.
+  A word starting at 2193 ms places this key at 2293 ms. Keep `ms` and
+  `anim.delay` as fallback times. Reading the slide returns the authored values.
+  Check the rendered result with `preview_timeline` around the word.
 - **When to hide an element late**: only for genuine reveals (quiz answers,
   final calculation results, punchlines) where the viewer should think first.
 

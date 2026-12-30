@@ -1,8 +1,8 @@
 {
   "name": "easeweb",
   "displayName": "EaseWeb",
-  "version": "1.3.0",
-  "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, custom HTML/CSS + SVG motion decks, and runnable-code courses on EaseWeb (easeweb.host).",
+  "version": "1.4.0",
+  "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, editable canvas animations, custom HTML/CSS + SVG decks, and runnable-code courses on EaseWeb (easeweb.host).",
   "author": {
     "name": "EaseWeb",
     "url": "https://easeweb.host"

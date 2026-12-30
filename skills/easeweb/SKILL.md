@@ -12,19 +12,23 @@ description: >-
 EaseWeb (`https://easeweb.host`) is a web presentation, motion-video, and
 interactive course platform connected via the `easeweb` Code Mode MCP server
 (`https://easeweb.host/mcp/code/`, 4 tools: `skills`, `search`, `execute`,
-`preview_visual`; classic 66-tool MCP remains at `https://easeweb.host/mcp/`).
+`preview_visual`; classic 67-tool MCP remains at `https://easeweb.host/mcp/`).
 
 ## Choose the Right Specialized Skill First
 
-This plugin ships **task-specific craft skills**. Before building, read the
-matching specialized skill (or read its live MCP resource if using MCP only):
+This plugin ships **8 modular craft skills** (this router + 7 playbooks). Before
+building, read the matching specialized skill (or load it on demand via the
+`skills` tool / live MCP resources `easeweb://skills/*`):
 
 | Task | Local Plugin Skill | Live MCP Resource |
 | --- | --- | --- |
+| Original visual identity, palettes, typography, covers, layout rhythm | `easeweb-art-direction` | `easeweb://skills/art-direction` |
+| Narrative arc, hook-to-CTA structure, show-then-highlight pacing, `advance_mode` | `easeweb-storytelling` | `easeweb://skills/storytelling` |
+| Editable canvas motion, HTML/CSS + SVG slides, keyframes, counters, rings | `easeweb-motion-design` | `easeweb://skills/motion-design` |
 | Vertical `9:16` Reels / TikTok / Shorts or narrated video export | `easeweb-video-reels` | `easeweb://skills/video-reels` |
-| Bespoke HTML/CSS + SVG slides, animations, counters, rings, visual QA | `easeweb-motion-design` | `easeweb://skills/motion-design` |
 | Narrator scripting, voiceover synthesis/upload, 5 karaoke subtitle styles | `easeweb-voice-subtitles` | `easeweb://skills/voice-subtitles` |
 | Multi-lesson courses, branching links, runnable SQL/Python/Bash/DB labs | `easeweb-interactive-courses` | `easeweb://skills/interactive-courses` |
+| Pre-publish visual, timeline/MP4, transition, sync-word & code QA | `easeweb-quality-assurance` | `easeweb://skills/quality-assurance` |
 
 ## Core Principle: Original Craft Tailored to Each User
 
@@ -35,8 +39,8 @@ Never stamp generic stock templates verbatim. Instead:
    across the deck via `shared_css` and `sync_element_layout`.
 2. **Compose with the agent's own capabilities**: if your environment has local
    image/video generation, SVG design, or TTS skills, generate bespoke assets
-   locally and upload them cleanly (`upload_image`, `upload_voiceover`) instead
-   of falling back to plain defaults.
+   locally and upload them cleanly (`upload_image`, `upload_video`,
+   `upload_voiceover`) instead of falling back to plain defaults.
 3. **Use `list_html_templates` for structural inspiration**, not copy-paste.
 
 ## Standard Workflow

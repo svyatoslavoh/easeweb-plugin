@@ -10,8 +10,8 @@
   "plugins": [
     {
       "name": "easeweb",
-      "source": "./easeweb",
-      "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, custom HTML/CSS + SVG motion decks, and runnable-code courses on EaseWeb (easeweb.host)."
+      "source": "./",
+      "description": "Create, direct, narrate, and review interactive web presentations, 9:16 Reels/Shorts videos, editable canvas animations, custom HTML/CSS + SVG decks, and runnable-code courses on EaseWeb (easeweb.host)."
     }
   ]
 }

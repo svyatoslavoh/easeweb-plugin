@@ -40,6 +40,10 @@ Run `check_layout` across the deck and inspect every warning:
 - Call `get_tts_status` / `list_voiceover_jobs` if synthesis fails or stalls.
 - Call `get_voiceover_timing` on narrated slides to confirm `has_audio=true`,
   `stale=false`, consistent voice across the deck, and empty `unresolved_sync_words`.
+- Check `timing_source` separately. `provider` means supplied word boundaries,
+  `recognized` means speech recognition on an uploaded file, and `estimated`
+  means approximate timing based on the text and duration. Both recognized and
+  estimated timing report `exact=false`. Review the audio before claiming precision.
 
 ## 5. Verify Code, Links, Localizations & Mobile
 
