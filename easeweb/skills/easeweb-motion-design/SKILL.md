@@ -13,6 +13,25 @@ Treat every presentation as bespoke visual communication, not a generic slide
 template dump. Build a cohesive, original art direction matched to the user's
 subject matter, industry, and personal taste.
 
+## Editable motion on the canvas
+
+When the author wants to drag individual objects, prefer native blocks. Estimate the number of blocks
+and repeated assets before writing. Prototype one group and inspect a short interval first.
+Give the cart parts the same group and anim.keyframes [{"ms":28200},{"ms":31800,"dx":480}].
+A separate strike can use {"accent":"strike","delay":34100}. The first and last poses persist.
+Set from_ms and until_ms for temporary inserts. For narration, add sync to anim or an individual
+frame, for example {"word":"mass","occurrence":2,"offset":-100}. Check exact and stale separately.
+Keep fallback times ordered and resolve missing words before publishing. Report estimated timing as such.
+Set the same anim.stagger_ms on group members for a cascade in layer order. For a moving connector,
+assign a unique anchor_id to each target and use bind_start and bind_end on the line.
+After a full get_slide pass its version as since_version on the next unfiltered read. Merge returned
+objects by ID, apply deleted_ids, removed_fields and optional order, then retain the new version.
+On version_unavailable fetch the full slide. For a narrated MP4 set video=true on preview_timeline
+with range_ms spanning up to 10 seconds. Fetch video_url within 30 minutes as the same user.
+Read get_slide with group, start_ms and end_ms to inspect motion. A partial response omits other blocks.
+Patch only the changed IDs with edit_blocks and the full slide version. Review preview_timeline with
+range_ms [28000,34500]. Avoid rendering a series of image blocks for each frame of one movement.
+
 ## 1. Establish a Custom Visual System in `shared_css`
 
 Before writing slide HTML, define a tight token set in `shared_css`:
